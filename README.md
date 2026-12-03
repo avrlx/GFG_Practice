@@ -30,6 +30,7 @@ Automatically synced GeeksforGeeks solutions.
 | 22 | [Multiply 2 Matrices](./0022-multiply-2-matrices4144) | Medium | Java |
 | 23 | [Count Distinct in Array](./0023-find-distinct-elements-130928) | Easy | Java |
 | 24 | [All Subsequences of String](./0024-power-set4302) | Medium | C++ |
+| 25 | [Is Binary Tree Heap](./0025-is-binary-tree-heap) | Medium | C++ |
 
 ## Topics
 
@@ -50,6 +51,10 @@ Automatically synced GeeksforGeeks solutions.
 - [0006-peak-element](./0006-peak-element)
 - [0008-square-root](./0008-square-root)
 - [0011-kth-missing-positive-number-in-a-sorted-array](./0011-kth-missing-positive-number-in-a-sorted-array)
+
+### Binary Search Tree
+
+- [0025-is-binary-tree-heap](./0025-is-binary-tree-heap)
 
 ### Bit Magic
 
@@ -72,6 +77,10 @@ Automatically synced GeeksforGeeks solutions.
 ### Hash
 
 - [0017-non-repeating-character](./0017-non-repeating-character)
+
+### Heap
+
+- [0025-is-binary-tree-heap](./0025-is-binary-tree-heap)
 
 ### Java
 
@@ -125,6 +134,10 @@ Automatically synced GeeksforGeeks solutions.
 - [0016-maximum-occuring-character](./0016-maximum-occuring-character)
 - [0017-non-repeating-character](./0017-non-repeating-character)
 - [0024-power-set4302](./0024-power-set4302)
+
+### Tree
+
+- [0025-is-binary-tree-heap](./0025-is-binary-tree-heap)
 
 ### two-pointer-algorithm
 
